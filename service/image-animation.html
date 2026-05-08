@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تحريك الصور</title>
+
+<link rel="icon" href="../images/logo_web.webp" type="image/png">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/style-services.css">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+ .motion-section{
+  text-align:center;
+  padding:40px 20px;
+}
+
+.motion-container{
+  display:grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap:20px 50px;
+  max-width:900px;
+  margin:20px auto;
+}
+
+.motion-card{
+  background:#fff;
+  padding:15px;
+  border-radius:15px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.05);
+  transition:0.3s;
+}
+
+.motion-card img,
+.motion-card video{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+.motion-card p{
+  margin-bottom:10px;
+  font-weight:bold;
+}
+
+/* تأثير */
+.motion-card:hover{
+  transform:translateY(-5px);
+}
+
+/* موبايل */
+@media(max-width:768px){
+  .motion-container{
+    grid-template-columns:1fr;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+<div class="logo-box">
+  <img class="logo-img" src="../images/logo_web.webp" alt="">
+  <div class="logo">Generative AI</div>
+</div>
+
+<nav>
+  <a href="../index.html">الرئيسية</a>
+  <a href="../index.html#video">فيديو</a>
+  <a href="../index.html#ai-layout">عن AI</a>
+  <a href="../index.html#tools">الأدوات</a>
+  <a href="../index.html#gallery">المعرض</a>
+  <a href="../index.html#services">الخدمات</a>
+</nav>
+
+<div class="search">
+  <input type="text" placeholder="ابحث...">
+</div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>تحريك الصور بالذكاء الاصطناعي</h1>
+  <p>حوّل الصور الثابتة إلى مشاهد حية ومتحركة بسهولة</p>
+</section>
+
+<!-- CONTENT -->
+<div class="section">
+
+<h2>ما هي خدمة تحريك الصور؟</h2>
+<p>
+هي تقنية تعتمد على الذكاء الاصطناعي لتحويل الصور الثابتة إلى فيديوهات متحركة،
+حيث يتم إضافة حركة للوجه أو العناصر داخل الصورة بطريقة واقعية.
+</p>
+
+<p>
+تُستخدم هذه التقنية في إحياء الصور القديمة، وصناعة محتوى جذاب للسوشال ميديا،
+وإضافة تأثيرات احترافية دون الحاجة لخبرة في المونتاج.
+</p>
+
+<div class="cards-3">
+
+  <!-- كيف تعمل -->
+  <div class="info-card">
+    <h3>كيف تعمل هذه التقنية؟</h3>
+    <ul>
+      <li>رفع الصورة إلى الأداة.</li>
+      <li>تحليل ملامح الصورة.</li>
+      <li>اختيار نوع الحركة (وجه – كاميرا – تأثيرات).</li>
+      <li>تطبيق الحركة باستخدام الذكاء الاصطناعي.</li>
+      <li>إخراج الفيديو النهائي.</li>
+    </ul>
+  </div>
+
+  <!-- المميزات -->
+  <div class="info-card">
+    <h3>مميزات تحريك الصور</h3>
+    <ul>
+      <li>تحويل الصور العادية إلى محتوى جذاب.</li>
+      <li>سهولة الاستخدام.</li>
+      <li>نتائج سريعة.</li>
+      <li>مؤثرات احترافية.</li>
+      <li>مناسب للسوشال ميديا.</li>
+    </ul>
+  </div>
+
+  <!-- السلبيات -->
+  <div class="info-card">
+    <h3>السلبيات والتحديات</h3>
+    <ul>
+      <li>بعض النتائج قد تكون غير واقعية.</li>
+      <li>خيارات محدودة في النسخ المجانية.</li>
+      <li>تحتاج صورة بجودة جيدة.</li>
+      <li>تعتمد على الإنترنت.</li>
+    </ul>
+  </div>
+
+</div>
+
+<h2>أهم استخدامات هذه الخدمة</h2>
+<ul>
+  <li>تحريك الصور القديمة.</li>
+  <li>إنشاء فيديوهات للسوشال ميديا.</li>
+  <li>إضافة حياة للصور الشخصية.</li>
+  <li>الإعلانات والتسويق.</li>
+  <li>صناعة محتوى إبداعي.</li>
+</ul>
+
+<h2>أمثلة على أدوات مشهورة</h2>
+<ul>
+  <li>D-ID: تحريك الصور وإنشاء فيديوهات بشخصيات تتكلم.</li>
+  <li>Runway: إنشاء فيديوهات وتحريك الصور.</li>
+  <li>Pika Labs: تحويل الصور إلى فيديو.</li>
+</ul>
+
+<section class="motion-section">
+  <h2>قبل وبعد تحريك الصورة</h2>
+
+  <div class="motion-container">
+
+    <!-- قبل (صورة) -->
+    <div class="motion-card">
+      <p>قبل</p>
+      <img src="../images/cars-wallpapers.webp" alt="صورة السيارة">
+    </div>
+
+    <!-- بعد (فيديو) -->
+    <div class="motion-card">
+      <p>بعد</p>
+      <video controls autoplay muted loop>
+        <source src="../videos/car-motion.mp4" type="video/mp4">
+      </video>
+    </div>
+
+  </div>
+</section>
+
+<h2>روابط الأدوات</h2>
+<a class="btn" href="https://www.d-id.com" target="_blank">D-ID</a>
+<a class="btn" href="https://runwayml.com" target="_blank">Runway</a>
+<a class="btn" href="https://pika.art" target="_blank">Pika</a>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+
+    <div>
+      <h3>عن الموقع</h3>
+      <p>منصة تعليمية + خدمات + ذكاء اصطناعي</p>
+    </div>
+
+    <div>
+      <h3>روابط</h3>
+      <a href="../index.html">الرئيسية</a>
+      <a href="../index.html#services">الخدمات</a>
+      <a href="../index.html#gallery">المعرض</a>
+    </div>
+
+    <div>
+      <h3>تواصل</h3>
+      <p>📧 email@example.com</p>
+      <p>📞 05xxxxxxxx</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 جميع الحقوق محفوظة
+  </div>
+</footer>
+
+</body>
+</html>
